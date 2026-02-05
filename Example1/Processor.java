@@ -1,0 +1,9 @@
+package LEc8_objectAndClass.Example1;
+
+public class Processor {
+
+    public static void main(String[] args) {
+        Car myCar = new Car("Lamborghini", 2020);
+        myCar.displayDetails();
+    }
+}
